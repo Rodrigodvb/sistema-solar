@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #1a0033 0%, #000814 40%, #000 75%);
+    overflow: hidden;
+}
+.espaco {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+.estrela {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: piscar 2s infinite alternate;
+}
+.orbita {
+    position: absolute;
+    border: 1px dashed rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.orbita-mercurio { width: 150px; height: 150px;}
+.orbita-venus { width: 250px;  height: 250px;}
+.orbita-terra { width: 400px; height: 400px;}
+.orbita-marte   { width: 550px; height: 550px; }
+.orbita-jupiter { width: 750px; height: 750px; }
+.orbita-saturno { width: 950px; height: 950px; }
+.orbita-urano   { width: 1150px; height: 1150px; }
+.orbita-netuno  { width: 1350px; height: 1350px; }
+@keyframes pulsarSol {
+    0% { box-shadow: 0 0 40px orange; transform:  translate(-50%, -50%) scale(1);}
+    50% { box-shadow: 0 0 80px #ffae00; transform:  translate(-50%, -50%) scale(1.05);}
+    100% { box-shadow: 0 0 40px orange; transform: translate(-50%, -50%) scale(1);}
+}
+.sol {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, #ffd700, #ff8c00);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    animation: pulsarSol 4s ease-in-out infinite;
+}
+.mercurio { 
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: gray;
+    border-radius: 50%;
+}
+.venus { 
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: orange;
+    border-radius: 50%;
+}
+.terra { 
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, #2b6cff, #1b3f91);
+    border-radius: 50%;
+    box-shadow: 0 0 10px #4da6ff;
+}
+.marte {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: #c1440e;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #ff4500;
+}
+.jupiter {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(#d2b48c, #a0522d);
+    border-radius: 50%;
+}
+.saturno {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: #d8c28f;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #e6d8ad;
+}
+/* Anel de Saturno */
+.saturno::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(20deg);
+}
+.urano {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: #7fffd4;
+    border-radius: 50%;
+}
+.netuno {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: #4169e1;
+    border-radius: 50%;
+}
+.lua-terra {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle, #ddd, #999);
+    border-radius: 50%;
+    box-shadow: 0 0 5px white;
+}
+.lua-pequena {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #ccc;
+    border-radius: 50%;
+}
+.lua-media{
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ccc;
+    border-radius: 50%;
+}
+.lua-grande {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #ddd;
+    border-radius: 50%;
+}
